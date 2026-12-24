@@ -17,6 +17,7 @@
 | The Updated Claude Truth Prompt (keyword TRUTH) | https://get.zuckerdigital.com/pdf/claude-truth-prompt-guide.pdf | PDF lead magnet, 5pp. Revised prompt concept by @maverickgpt; Claude adaptation, tests, limitations, and source notes by Stefanie Zucker. | 2026-10-09 |
 | AI Model Task Chart (keyword AIChart) | https://get.zuckerdigital.com/pdf/ai-model-task-chart.pdf | Internal AI task-to-model selection chart, created with Muse | 2026-10-18 |
 | Assistive Access Photo Fix (keyword ASSIST) | https://get.zuckerdigital.com/assist/ | Caregiver guide for restoring viewing, deleting, and sharing photos by text or email in iPhone Assistive Access; PDF at /pdf/assistive-access-photo-guide.pdf | 2026-11-08 |
+| Taffy Part 2 watch page for Pawtrait Communities | https://get.zuckerdigital.com/taffy/ | HTML watch page (taffy/index.html) | 2026-12-24 |
 
 > While DNS for get.zuckerdigital.com propagates, the same file is also at:
 > https://stefz2026.github.io/resources/pdf/claude-skills-starter-pack.pdf
