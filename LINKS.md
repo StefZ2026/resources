@@ -18,6 +18,12 @@
 | AI Model Task Chart (keyword AIChart) | https://get.zuckerdigital.com/pdf/ai-model-task-chart.pdf | Internal AI task-to-model selection chart, created with Muse | 2026-10-18 |
 | Assistive Access Photo Fix (keyword ASSIST) | https://get.zuckerdigital.com/assist/ | Caregiver guide for restoring viewing, deleting, and sharing photos by text or email in iPhone Assistive Access; PDF at /pdf/assistive-access-photo-guide.pdf | 2026-11-08 |
 | Taffy Part 2 watch page for Pawtrait Communities | https://get.zuckerdigital.com/taffy/ | HTML watch page (taffy/index.html) | 2026-12-24 |
+| 5 prompts to analyze my business (keyword PROFIT) | https://get.zuckerdigital.com/profit/ | HTML guide (/profit/index.html). Five-prompt business check-up; prompt chain by Sabrina Ramonov. | 2026-12-30 |
+| Find and remove your photos online (keyword PHOTO) | https://get.zuckerdigital.com/photo/ | HTML guide (/photo/index.html). Three prompts to find and remove your photos online; flow by Sabrina Ramonov. | 2026-12-30 |
+| ChatGPT knows your secrets (keyword SECRET) | https://get.zuckerdigital.com/secret/ | HTML guide (/secret/index.html). Four prompts, including the bonus; prompts by MaverickGPT. | 2026-12-30 |
+| The copy-paste cover letter prompt (keyword COVER) | https://get.zuckerdigital.com/cover/ | HTML guide (/cover/index.html). Cover letter prompt by Sabrina Ramonov. | 2026-12-30 |
+| 5 free AI courses with certificates (keyword COURSES) | https://get.zuckerdigital.com/courses/ | HTML guide (/courses/index.html). Five free AI courses with links. | 2026-12-30 |
+| ChatGPT personal color analysis prompt (keyword COLORS) | https://get.zuckerdigital.com/colors/ | HTML guide (/colors/index.html). Personal color analysis prompt by MaverickGPT. | 2026-12-30 |
 
 > While DNS for get.zuckerdigital.com propagates, the same file is also at:
 > https://stefz2026.github.io/resources/pdf/claude-skills-starter-pack.pdf
