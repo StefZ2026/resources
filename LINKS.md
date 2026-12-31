@@ -41,3 +41,4 @@
 | /100-codes/ | 100 Secret Codes to Learn Anything (Post 101, keyword CODES); original interactive page and latest v4 PDF at /pdf/100-secret-codes.pdf | 2026-10-29 |
 | /weekend/ | 5 things to build with Claude in one weekend - every prompt; PDF at /pdf/claude-weekend-builds.pdf | Maverick weekend builds copy post, keyword WEEKEND | 2026-11-28 |
 | /power/ | The G-d Mode Prompt - full prompt with a copy button | Maverick G-d Mode prompt copy post, keyword POWER | 2026-12-30 |
+| /summit/ | 5 Prompt Sampler (Five Things to Try with AI Today); PDF at /pdf/zucker-digital-5-prompt-sampler.pdf | AI Business Summit ads, keyword SUMMIT | 2026-12-30 |
