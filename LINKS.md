@@ -24,6 +24,8 @@
 | The copy-paste cover letter prompt (keyword COVER) | https://get.zuckerdigital.com/cover/ | HTML guide (/cover/index.html). Cover letter prompt by Sabrina Ramonov. | 2026-12-30 |
 | 5 free AI courses with certificates (keyword COURSES) | https://get.zuckerdigital.com/courses/ | HTML guide (/courses/index.html). Five free AI courses with links. | 2026-12-30 |
 | ChatGPT personal color analysis prompt (keyword COLORS) | https://get.zuckerdigital.com/colors/ | HTML guide (/colors/index.html). Personal color analysis prompt by MaverickGPT. | 2026-12-30 |
+| Professional headshots and portraits with ChatGPT (keyword HEADSHOT) | https://get.zuckerdigital.com/headshot/ | HTML guide (/headshot/index.html). Four portrait prompts by MaverickGPT. | 2026-12-30 |
+| Turn your income goal into an action plan (keyword MONEY) | https://get.zuckerdigital.com/money/ | HTML guide (/money/index.html). Four prompts, including the bonus; prompt chain by Sabrina Ramonov. | 2026-12-30 |
 
 > While DNS for get.zuckerdigital.com propagates, the same file is also at:
 > https://stefz2026.github.io/resources/pdf/claude-skills-starter-pack.pdf
